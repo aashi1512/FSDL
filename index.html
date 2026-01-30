@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coffee Haven</title>
+
+<link rel="stylesheet" href="cstyle.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<h1>Coffee Haven!</h1>
+<h2>Please pick a coffee of your liking and I'll show you how to make it!</h2>
+
+<!-- ICED BEVERAGES -->
+<h3>Iced Beverages</h3>
+<div class="coffee-list">
+
+<button onclick="showRecipe('iced_latte')">Iced Latte</button>
+<div id="iced_latte" class="recipe">Coffee, Milk, Ice, Sugar</div>
+
+<button onclick="showRecipe('iced_french_vanilla')">Iced French Vanilla Latte</button>
+<div id="iced_french_vanilla" class="recipe">Coffee, Milk, Ice, Vanilla Syrup</div>
+
+<button onclick="showRecipe('iced_mocha')">Iced Mocha Latte</button>
+<div id="iced_mocha" class="recipe">Coffee, Milk, Ice, Chocolate Syrup</div>
+
+<button onclick="showRecipe('iced_americano')">Iced Americano</button>
+<div id="iced_americano" class="recipe">Espresso, Water, Ice</div>
+
+<button onclick="showRecipe('iced_choc_chip')">Iced Chocolate Chip Latte</button>
+<div id="iced_choc_chip" class="recipe">Coffee, Milk, Ice, Chocolate Chips, Syrup</div>
+
+<button onclick="showRecipe('iced_cappuccino')">Iced Cappuccino</button>
+<div id="iced_cappuccino" class="recipe">Coffee, Milk Foam, Ice</div>
+
+<button onclick="showRecipe('iced_tiramisu')">Iced Tiramisu Latte</button>
+<div id="iced_tiramisu" class="recipe">Coffee, Milk, Ice, Cocoa Powder, Cream</div>
+
+<button onclick="showRecipe('dalgona')">Dalgona Coffee</button>
+<div id="dalgona" class="recipe">Instant Coffee, Sugar, Hot Water, Milk</div>
+
+</div>
+
+<img src="iced.jpeg" alt="Cold Coffee" />
+
+<!-- MILKSHAKES -->
+<h3>Milkshakes</h3>
+<div class="coffee-list">
+
+<button onclick="showRecipe('strawberry')">Strawberry Milkshake</button>
+<div id="strawberry" class="recipe">Strawberries, Milk, Ice Cream, Sugar</div>
+
+<button onclick="showRecipe('chocolate')">Chocolate Milkshake</button>
+<div id="chocolate" class="recipe">Chocolate Syrup, Milk, Ice Cream</div>
+
+<button onclick="showRecipe('biscoff')">Biscoff Milkshake</button>
+<div id="biscoff" class="recipe">Biscoff Spread, Milk, Ice Cream</div>
+
+<button onclick="showRecipe('red_velvet')">Red Velvet Milkshake</button>
+<div id="red_velvet" class="recipe">Red Velvet Cake, Milk, Ice Cream</div>
+
+<button onclick="showRecipe('mango')">Mango Milkshake</button>
+<div id="mango" class="recipe">Mango, Milk, Ice Cream, Sugar</div>
+
+</div>
+
+<img src="milkshake.jpeg" alt="Three milkshakes" />
+
+<!-- HOT BEVERAGES -->
+<h3>Hot Beverages</h3>
+<div class="coffee-list">
+
+<button onclick="showRecipe('latte')">Café Latte</button>
+<div id="latte" class="recipe">Espresso, Steamed Milk</div>
+
+<button onclick="showRecipe('cappuccino')">Cappuccino</button>
+<div id="cappuccino" class="recipe">Espresso, Steamed Milk, Foam</div>
+
+<button onclick="showRecipe('americano')">Americano</button>
+<div id="americano" class="recipe">Espresso, Hot Water</div>
+
+<button onclick="showRecipe('espresso')">Espresso</button>
+<div id="espresso" class="recipe">Ground Coffee, Hot Water</div>
+
+<button onclick="showRecipe('pistachio')">Pistachio Latte</button>
+<div id="pistachio" class="recipe">Espresso, Milk, Pistachio Syrup</div>
+
+<button onclick="showRecipe('flatwhite')">Flat White</button>
+<div id="flatwhite" class="recipe">Espresso, Steamed Milk</div>
+
+</div>
+
+<img src="hot.jpeg" alt="Hot Coffee" />
+
+<h1>Please visit again!</h1>
+
+<script src="script.js"></script>
+
+</body>
+</html>
